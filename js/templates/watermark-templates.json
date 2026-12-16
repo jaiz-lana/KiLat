@@ -1,0 +1,28 @@
+{
+  "presets": [
+    {
+      "id": "dosen-draft",
+      "name": "Draft Dosen",
+      "template": "DRAFT - {{nama_dosen}} ({{tanggal}})",
+      "opacity": 0.25,
+      "angle": -35,
+      "color": "#B45309"
+    },
+    {
+      "id": "admin-confidential",
+      "name": "Rahasia Unit Kerja",
+      "template": "CONFIDENTIAL - {{unit_kerja}} | {{nip}}",
+      "opacity": 0.2,
+      "angle": -45,
+      "color": "#991B1B"
+    },
+    {
+      "id": "kampus-resmi",
+      "name": "Dokumen Resmi Kampus",
+      "template": "{{institusi}} - {{tanggal}}",
+      "opacity": 0.15,
+      "angle": 0,
+      "color": "#1E3A8A"
+    }
+  ]
+}

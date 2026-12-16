@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KiLat Pro — Pengaturan &amp; Template</title>
+  <link rel="stylesheet" href="../css/premium.css" />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--kilat-pro-bg); color: var(--kilat-pro-text); margin: 0; padding: 2rem 1rem; }
+    .container { max-width: 720px; margin: 0 auto; }
+    select, input { width: 100%; padding: 0.65rem; border: 1px solid #d1d5db; border-radius: 0.5rem; margin: 0.5rem 0 1rem; box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="../index.html">← Kembali ke KiLat</a>
+    <h1>Pengaturan <span class="kilat-pro-badge">PRO</span></h1>
+
+    <div class="kilat-pro-card">
+      <h2>Bahasa OCR Default</h2>
+      <select id="ocrLang">
+        <option value="eng">English (Default Gratis)</option>
+        <option value="ind">Bahasa Indonesia (Pro)</option>
+        <option value="ara">العربية / Arab (Pro)</option>
+        <option value="jav">Basa Jawa (Pro)</option>
+      </select>
+
+      <h2>Cloud Sync (Supabase)</h2>
+      <p>Hanya metadata job &amp; template yang disinkronkan. File Anda tetap 100% di browser.</p>
+      <button id="saveBtn" class="kilat-pro-btn">Simpan Preferensi</button>
+      <p id="savedMsg" style="display:none; color:#059669; font-weight:600;">✅ Preferensi disimpan.</p>
+    </div>
+  </div>
+
+  <script>
+    const ocrSelect = document.getElementById('ocrLang');
+    const savedMsg = document.getElementById('savedMsg');
+    ocrSelect.value = localStorage.getItem('kilat_pro_ocr_lang') || 'eng';
+
+    document.getElementById('saveBtn').addEventListener('click', () => {
+      localStorage.setItem('kilat_pro_ocr_lang', ocrSelect.value);
+      savedMsg.style.display = 'block';
+      setTimeout(() => { savedMsg.style.display = 'none'; }, 2500);
+    });
+  </script>
+</body>
+</html>

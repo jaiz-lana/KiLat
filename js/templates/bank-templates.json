@@ -1,0 +1,50 @@
+{
+  "bca": {
+    "name": "BCA",
+    "columns": [
+      { "key": "date", "label": "Tanggal", "regex": "^\\d{2}/\\d{2}(/\\d{4})?$" },
+      { "key": "description", "label": "Keterangan", "regex": "^.+$" },
+      { "key": "debit", "label": "Debet", "type": "currency" },
+      { "key": "credit", "label": "Kredit", "type": "currency" },
+      { "key": "balance", "label": "Saldo", "type": "currency" }
+    ],
+    "header_rows": 3,
+    "footer_rows": 2
+  },
+  "bri": {
+    "name": "BRI",
+    "columns": [
+      { "key": "date", "label": "Tanggal", "regex": "^\\d{2}/\\d{2}/\\d{2,4}$" },
+      { "key": "description", "label": "Uraian Transaksi", "regex": "^.+$" },
+      { "key": "debit", "label": "Debet", "type": "currency" },
+      { "key": "credit", "label": "Kredit", "type": "currency" },
+      { "key": "balance", "label": "Saldo", "type": "currency" }
+    ],
+    "header_rows": 4,
+    "footer_rows": 2
+  },
+  "mandiri": {
+    "name": "Mandiri",
+    "columns": [
+      { "key": "date", "label": "Posting Date", "regex": "^\\d{2}/\\d{2}/\\d{4}$" },
+      { "key": "description", "label": "Remark", "regex": "^.+$" },
+      { "key": "debit", "label": "Debit", "type": "currency" },
+      { "key": "credit", "label": "Credit", "type": "currency" },
+      { "key": "balance", "label": "Balance", "type": "currency" }
+    ],
+    "header_rows": 3,
+    "footer_rows": 1
+  },
+  "bni": {
+    "name": "BNI",
+    "columns": [
+      { "key": "date", "label": "Tanggal Transaksi", "regex": "^\\d{2}-\\d{2}-\\d{4}$" },
+      { "key": "description", "label": "Keterangan", "regex": "^.+$" },
+      { "key": "debit", "label": "Debet", "type": "currency" },
+      { "key": "credit", "label": "Kredit", "type": "currency" },
+      { "key": "balance", "label": "Saldo", "type": "currency" }
+    ],
+    "header_rows": 3,
+    "footer_rows": 2
+  }
+}

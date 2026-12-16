@@ -1,0 +1,22 @@
+name = "kilat-pro-worker"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "KILAT_KV"
+id = "fd1128013ab9468cb273ae25ba4cc2e4"
+preview_id = "0c930c1a8b5845ea8b087900d3ca6a13"
+
+[vars]
+ALLOWED_ORIGIN = "https://kilat.app"
+FAIR_USE_MONTHLY_LIMIT_PERSONAL = "200"
+FAIR_USE_MONTHLY_LIMIT_TEAM = "2000"
+MAX_DEVICES_PER_KEY = "3"
+
+# Secrets to configure via `wrangler secret put`:
+# - STRIPE_SECRET_KEY
+# - STRIPE_WEBHOOK_SECRET
+# - CLOUDCONVERT_API_KEY
+# - SUPABASE_URL
+# - SUPABASE_SERVICE_ROLE_KEY

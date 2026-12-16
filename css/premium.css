@@ -1,0 +1,47 @@
+/* KiLat Pro — Premium UI Styles (Warm Palette + Gold Accent) */
+:root {
+  --kilat-pro-gold: #d97706;
+  --kilat-pro-gold-light: #fef3c7;
+  --kilat-pro-bg: #fffbeb;
+  --kilat-pro-text: #1f2937;
+  --kilat-pro-border: #fde68a;
+}
+
+.kilat-pro-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: 9999px;
+  letter-spacing: 0.03em;
+}
+
+.kilat-pro-card {
+  background: #ffffff;
+  border: 1px solid var(--kilat-pro-border);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(217, 119, 6, 0.08);
+}
+
+.kilat-pro-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--kilat-pro-gold);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.625rem 1.25rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.kilat-pro-btn:hover {
+  opacity: 0.9;
+}
