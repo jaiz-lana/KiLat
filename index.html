@@ -40,6 +40,8 @@
     <script src="vendor/jspdf.umd.min.js"></script>
     <script src="vendor/html2canvas.min.js"></script>
     <script src="security.js"></script>
+    <link rel="stylesheet" href="css/premium.css">
+    <script type="module" src="js/premium.js"></script>
 
     <!-- ========================= -->
     <!-- CONFIGURATION & STYLES    -->
@@ -358,6 +360,9 @@
 
             <!-- Right Actions (Theme & Settings) -->
             <div class="flex items-center gap-2 sm:gap-3">
+                <a id="kilat-pro-header-badge" href="pages/pricing.html" class="px-3 py-2 rounded-xl flex items-center gap-1.5 bg-amber-50 hover:bg-amber-100 text-amber-700 border border-amber-200 text-sm font-bold shadow-sm transition-colors">
+                    <i class="fas fa-crown text-amber-500"></i> <span class="hidden sm:inline">Upgrade Pro</span>
+                </a>
                 <button onclick="document.getElementById('settings-modal').classList.remove('hidden')" class="px-4 py-2 rounded-xl flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-600 transition-colors border border-[#dfe4d8] text-sm font-bold shadow-sm">
                     <i class="fas fa-cog"></i> <span class="hidden sm:inline" data-i18n="btnSettings">Pengaturan</span>
                 </button>
